@@ -39,7 +39,7 @@ sudo apt install broadcom-sta-dkms dkms linux-headers-$(uname -r)
 Clone this repository anywhere, then run the script as root:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/broadcom-sta-fixes.git
+git clone https://github.com/thej2k1/broadcom-sta-fixes.git
 cd broadcom-sta-fixes
 sudo ./reapply-patches.sh
 ```

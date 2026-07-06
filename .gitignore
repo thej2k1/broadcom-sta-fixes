@@ -7,3 +7,7 @@
 # Any local test scripts or scratch files
 scratch/
 test/
+
+# Local work log and Claude Code session data
+SESSIONS.md
+.claude/
