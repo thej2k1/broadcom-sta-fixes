@@ -1,0 +1,9 @@
+# Editor artifacts
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Any local test scripts or scratch files
+scratch/
+test/

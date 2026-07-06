@@ -1,0 +1,18 @@
+--- src/include/linuxver.h	2025-05-16 00:16:38.000000000 +0530
++++ src/include/linuxver.h	2026-06-28 10:34:09.296870341 +0530
+@@ -597,3 +597,15 @@
+ #endif 
+ 
+ #endif 
++
++#if LINUX_VERSION_CODE >= KERNEL_VERSION(6, 17, 0)
++#ifndef from_timer
++#define from_timer(var, callback_timer, timer_fieldname)         container_of(callback_timer, typeof(*var), timer_fieldname)
++#endif
++#ifndef del_timer
++#define del_timer(timer) timer_delete(timer)
++#endif
++#ifndef del_timer_sync
++#define del_timer_sync(timer) timer_delete_sync(timer)
++#endif
++#endif
